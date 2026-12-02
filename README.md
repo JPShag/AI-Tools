@@ -112,6 +112,7 @@ A comprehensive list of AI chatbots, tools, and resources for generation, coding
 ### AI Indexes
 
   * **[LLM Explorer](https://llm-explorer.com/)** or **[LifeArchitect](https://lifearchitect.ai/models-table/)** - Databases and indexes of various LLMs.
+  * **[Botstest](https://botstest.com/)** - Robotics and embodied AI index with robot model profiles, development tools, models, datasets, and learning roadmaps.
   * **[FutureTools](https://www.futuretools.io/?pricing-model=free)** - A large directory of AI tools for different purposes.
   * **[Google Labs](https://labs.google/)** - A showcase of Google's latest AI experiments and tools.
 
