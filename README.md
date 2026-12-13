@@ -113,6 +113,7 @@ A comprehensive list of AI chatbots, tools, and resources for generation, coding
 
   * **[LLM Explorer](https://llm-explorer.com/)** or **[LifeArchitect](https://lifearchitect.ai/models-table/)** - Databases and indexes of various LLMs.
   * **[FutureTools](https://www.futuretools.io/?pricing-model=free)** - A large directory of AI tools for different purposes.
+  * **[AI Tool Compass](https://aitoolcompass.net/)** - Independent AI tools directory with sourced, dated pricing, free-plan and API facts, and an open CC BY 4.0 dataset.
   * **[Google Labs](https://labs.google/)** - A showcase of Google's latest AI experiments and tools.
 
 -----
