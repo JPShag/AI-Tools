@@ -60,6 +60,7 @@ A comprehensive list of AI chatbots, tools, and resources for generation, coding
   * **[Open WebUI](https://openwebui.com/)** - A self-hosted interface similar to ChatGPT for local LLMs.
   * **[GPT4Free](https://github.com/xtekky/gpt4free)** - A desktop application that provides access to various models.
   * **[Msty](https://msty.app/)** - A simple desktop app to download and run models locally.
+  * **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 -----
 
